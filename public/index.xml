@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Introcepland</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content on Introcepland</description>
+    <generator>Hugo</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Thu, 05 Feb 2026 15:53:53 +0800</lastBuildDate>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>求索者</title>
+      <link>http://localhost:1313/posts/%E6%B1%82%E7%B4%A2%E8%80%85/</link>
+      <pubDate>Thu, 05 Feb 2026 15:53:53 +0800</pubDate>
+      <guid>http://localhost:1313/posts/%E6%B1%82%E7%B4%A2%E8%80%85/</guid>
+      <description>&lt;p&gt;一个衣杉褴楼的人高举炬火，走在一条大雾漫漫的路上。&lt;/p&gt;&#xA;&lt;p&gt;狂风呼啸，雾却无穷无尽，从未散去，而是沉沉地弥漫着，将路的前后方都遮蔽在阴暗之中。四周寂静无声，唯独这个人高举的火焰，略微点亮了些许迷雾，在一整片荒原中微弱地闪烁着。 他只得以此照亮脚下，却无法看清眼前的路，他迟疑着，摸索着前进着。即便如此，他仍担心每步所产生的风，会与这里无时无刻都在刮的巨风一起，将炬火熄灭。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

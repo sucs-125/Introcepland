@@ -1,0 +1,35 @@
+baseURL = "http://localhost:1313/"
+languageCode = "zh-cn"
+title = "Introcepland"
+theme = "ananke"
+
+hasCJKLanguage = true
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+  series = "series"
+
+[permalinks]
+  posts = "/posts/:slug/"
+  novel = "/novel/:slug/"
+  logs  = "/logs/:slug/"
+  pages = "/:slug/"
+
+[menu]
+  [[menu.main]]
+    name = "文章"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    name = "小说"
+    url = "/novel/"
+    weight = 20
+  [[menu.main]]
+    name = "日志"
+    url = "/logs/"
+    weight = 30
+  [[menu.main]]
+    name = "关于"
+    url = "/about/"
+    weight = 40
