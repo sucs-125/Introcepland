@@ -6,8 +6,15 @@
     <description>Recent content on Introcepland</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 05 Feb 2026 15:53:53 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 05 Feb 2026 17:13:29 +0800</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>About</title>
+      <link>http://localhost:1313/about/</link>
+      <pubDate>Thu, 05 Feb 2026 17:13:29 +0800</pubDate>
+      <guid>http://localhost:1313/about/</guid>
+      <description>&lt;h2 id=&#34;youner&#34;&gt;Youner&lt;/h2&gt;&#xA;&lt;p&gt;！！！！&lt;/p&gt;&#xA;&lt;p&gt;嘿嘿&lt;/p&gt;</description>
+    </item>
     <item>
       <title>求索者</title>
       <link>http://localhost:1313/posts/%E6%B1%82%E7%B4%A2%E8%80%85/</link>

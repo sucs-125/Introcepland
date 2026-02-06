@@ -1,0 +1,38 @@
+{{ define "main" }}
+<div class="home">
+
+    <section class="intro">
+        <h1>Introcepland</h1>
+        <p class="tagline">
+            写作、记录、以及在迷雾中前行。
+        </p>
+    </section>
+
+    <section class="columns">
+        <div class="column">
+            <h2>文章</h2>
+            <ul>
+                {{ range first 5 (where .Site.RegularPages "Section" "posts") }}
+                <li>
+                    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+                </li>
+                {{ end }}
+            </ul>
+            <a class="more" href="/posts/">全部文章 →</a>
+        </div>
+
+        <div class="column">
+            <h2>小说</h2>
+            <ul>
+                {{ range first 5 (where .Site.RegularPages "Section" "novel") }}
+                <li>
+                    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+                </li>
+                {{ end }}
+            </ul>
+            <a class="more" href="/novel/">全部小说 →</a>
+        </div>
+    </section>
+
+</div>
+{{ end }}
