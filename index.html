@@ -1,38 +1,38 @@
 {{ define "main" }}
 <div class="home">
 
-    <section class="intro">
-        <h1>Introcepland</h1>
-        <p class="tagline">
-            Ğ´×÷¡¢¼ÇÂ¼¡¢ÒÔ¼°ÔÚÃÔÎíÖĞÇ°ĞĞ¡£
-        </p>
-    </section>
+  <section class="intro">
+    <h1>Introcepland</h1>
+    <p class="tagline">
+      å†™ä½œã€è®°å½•ã€ä»¥åŠåœ¨è¿·é›¾ä¸­å‰è¡Œã€‚
+    </p>
+  </section>
 
-    <section class="columns">
-        <div class="column">
-            <h2>ÎÄÕÂ</h2>
-            <ul>
-                {{ range first 5 (where .Site.RegularPages "Section" "posts") }}
-                <li>
-                    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-                </li>
-                {{ end }}
-            </ul>
-            <a class="more" href="/posts/">È«²¿ÎÄÕÂ ¡ú</a>
-        </div>
+  <section class="columns">
+    <div class="column">
+      <h2>æ–‡ç« </h2>
+      <ul>
+        {{ range first 5 (where .Site.RegularPages "Section" "posts") }}
+          <li>
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+          </li>
+        {{ end }}
+      </ul>
+      <a class="more" href="/posts/">å…¨éƒ¨æ–‡ç«  â†’</a>
+    </div>
 
-        <div class="column">
-            <h2>Ğ¡Ëµ</h2>
-            <ul>
-                {{ range first 5 (where .Site.RegularPages "Section" "novel") }}
-                <li>
-                    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-                </li>
-                {{ end }}
-            </ul>
-            <a class="more" href="/novel/">È«²¿Ğ¡Ëµ ¡ú</a>
-        </div>
-    </section>
+    <div class="column">
+      <h2>å°è¯´</h2>
+      <ul>
+        {{ range first 5 (where .Site.RegularPages "Section" "novel") }}
+          <li>
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+          </li>
+        {{ end }}
+      </ul>
+      <a class="more" href="/novel/">å…¨éƒ¨å°è¯´ â†’</a>
+    </div>
+  </section>
 
 </div>
 {{ end }}
